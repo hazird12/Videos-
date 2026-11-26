@@ -1,0 +1,59 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: "Montserrat", sans-serif; }
+
+    .t { position: absolute; left: 0; right: 0; text-align: center; font-family: "Archivo Black", "Montserrat", sans-serif;
+         color: #fff; -webkit-text-stroke: 10px #2a1a12; paint-order: stroke fill; letter-spacing: -0.01em; line-height: 0.98;
+         text-shadow: 0 10px 0 rgba(42,26,18,0.35); }
+    .t span { display: inline-block; }
+    .y { color: #ffd23f; } .r { color: #e63b2e; }
+    #le-world { position: absolute; inset: 0; }
+    #le-t1 { top: 215px; font-size: 84px; }
+    #le-t2 { top: 380px; font-size: 110px; }
+  </style>
+  <div id="root" data-composition-id="lemon" data-width="1080" data-height="1920">
+    <div id="le-world">
+      <svg viewBox="0 0 1080 1920" width="1080" height="1920" style="position:absolute;inset:0;overflow:visible">
+        <rect width="1080" height="1920" fill="#fff6c9"/>
+        <rect x="80" y="1120" width="920" height="90" rx="30" fill="#c08a55" stroke="#2a1a12" stroke-width="10"/>
+        <g id="le-lemon"><g transform="translate(540 1010)" stroke="#2a1a12" stroke-width="10" stroke-linejoin="round">
+          <path d="M-190 0 Q-200 -90 -110 -110 Q0 -150 110 -110 Q200 -90 190 0 Q200 90 110 110 Q0 150 -110 110 Q-200 90 -190 0 Z" fill="#ffe14d"/>
+          <path d="M-190 0 L-225 -10 L-225 10 Z M190 0 L225 -10 L225 10 Z" fill="#ffe14d"/>
+          <ellipse cx="-70" cy="-60" rx="40" ry="16" fill="#fff59a" stroke="none"/>
+        </g></g>
+        <g id="le-splat" opacity="0"><g transform="translate(540 1100)" stroke="#2a1a12" stroke-width="10" stroke-linejoin="round">
+          <path d="M-280 20 Q-300 -40 -200 -50 Q-120 -90 -40 -60 Q60 -100 140 -60 Q260 -70 280 10 Z" fill="#ffe14d"/>
+        </g></g>
+        <g><circle id="le-d0" cx="540" cy="1020" r="24" fill="#fff07a" stroke="#2a1a12" stroke-width="4" opacity="0"/><circle id="le-d1" cx="540" cy="1020" r="15" fill="#fff07a" stroke="#2a1a12" stroke-width="4" opacity="0"/><circle id="le-d2" cx="540" cy="1020" r="17" fill="#fff07a" stroke="#2a1a12" stroke-width="4" opacity="0"/><circle id="le-d3" cx="540" cy="1020" r="21" fill="#fff07a" stroke="#2a1a12" stroke-width="4" opacity="0"/><circle id="le-d4" cx="540" cy="1020" r="22" fill="#fff07a" stroke="#2a1a12" stroke-width="4" opacity="0"/><circle id="le-d5" cx="540" cy="1020" r="19" fill="#fff07a" stroke="#2a1a12" stroke-width="4" opacity="0"/><circle id="le-d6" cx="540" cy="1020" r="25" fill="#fff07a" stroke="#2a1a12" stroke-width="4" opacity="0"/><circle id="le-d7" cx="540" cy="1020" r="15" fill="#fff07a" stroke="#2a1a12" stroke-width="4" opacity="0"/><circle id="le-d8" cx="540" cy="1020" r="25" fill="#fff07a" stroke="#2a1a12" stroke-width="4" opacity="0"/><circle id="le-d9" cx="540" cy="1020" r="15" fill="#fff07a" stroke="#2a1a12" stroke-width="4" opacity="0"/><circle id="le-d10" cx="540" cy="1020" r="15" fill="#fff07a" stroke="#2a1a12" stroke-width="4" opacity="0"/><circle id="le-d11" cx="540" cy="1020" r="19" fill="#fff07a" stroke="#2a1a12" stroke-width="4" opacity="0"/><circle id="le-d12" cx="540" cy="1020" r="19" fill="#fff07a" stroke="#2a1a12" stroke-width="4" opacity="0"/><circle id="le-d13" cx="540" cy="1020" r="23" fill="#fff07a" stroke="#2a1a12" stroke-width="4" opacity="0"/><circle id="le-d14" cx="540" cy="1020" r="23" fill="#fff07a" stroke="#2a1a12" stroke-width="4" opacity="0"/><circle id="le-d15" cx="540" cy="1020" r="23" fill="#fff07a" stroke="#2a1a12" stroke-width="4" opacity="0"/><circle id="le-d16" cx="540" cy="1020" r="13" fill="#fff07a" stroke="#2a1a12" stroke-width="4" opacity="0"/><circle id="le-d17" cx="540" cy="1020" r="26" fill="#fff07a" stroke="#2a1a12" stroke-width="4" opacity="0"/><circle id="le-d18" cx="540" cy="1020" r="23" fill="#fff07a" stroke="#2a1a12" stroke-width="4" opacity="0"/><circle id="le-d19" cx="540" cy="1020" r="23" fill="#fff07a" stroke="#2a1a12" stroke-width="4" opacity="0"/><circle id="le-d20" cx="540" cy="1020" r="16" fill="#fff07a" stroke="#2a1a12" stroke-width="4" opacity="0"/><circle id="le-d21" cx="540" cy="1020" r="18" fill="#fff07a" stroke="#2a1a12" stroke-width="4" opacity="0"/></g>
+        <!-- mazo -->
+        <g id="le-mallet"><g stroke="#2a1a12" stroke-width="10" stroke-linejoin="round">
+          <rect x="420" y="520" width="240" height="140" rx="30" fill="#b9c0c6"/>
+          <rect x="520" y="300" width="40" height="230" rx="16" fill="#c8894e"/>
+        </g></g>
+      </svg>
+      <div id="le-t1" class="t">CUCHILLO SIN FILO =</div>
+      <div id="le-t2" class="t">¡<span class="y">SALPICA</span> TODO!</div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#le-world", { clipPath: "circle(0% at 540px 960px)" }, { clipPath: "circle(120% at 540px 960px)", duration: 0.35, ease: "power2.out" }, 0);
+      tl.fromTo("#le-t1", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.18 }, 0.3);
+      tl.fromTo("#le-mallet", { y: -300 }, { y: -360, duration: 0.3, ease: "power2.out" }, 0.264);
+      tl.to("#le-mallet", { y: 330, duration: 0.22, ease: "power4.in" }, 0.594);
+      tl.to("#le-mallet", { y: 120, duration: 0.4, ease: "power2.out" }, 0.864);
+      tl.set("#le-lemon", { opacity: 0 }, 0.814);
+      tl.set("#le-splat", { opacity: 1 }, 0.814);
+      [{"dx":-66.41652537298015,"dy":-484.6204025874686,"r":24.33075607335195},{"dx":-144.02341826478207,"dy":-187.8115051707509,"r":14.808614012319595},{"dx":-77.71730274171583,"dy":-372.0229327526024,"r":17.492073571309447},{"dx":-28.70514274507152,"dy":-519.003732779858,"r":20.782478359993547},{"dx":-227.23048372827057,"dy":-293.7462028924447,"r":22.344903556164354},{"dx":119.09205214119011,"dy":-529.7796746019752,"r":18.707103081978858},{"dx":15.75072188139476,"dy":-540.9517603413514,"r":25.128917722031474},{"dx":-190.08907197549777,"dy":-555.9456206812781,"r":14.826267393771559},{"dx":268.48175679175625,"dy":-52.511944360726545,"r":25.360689812805504},{"dx":-351.57589861558046,"dy":-319.5827989990696,"r":15.015620497986674},{"dx":-319.9591803696018,"dy":-446.0547139031784,"r":14.803549024742097},{"dx":445.21700860359846,"dy":-299.05120501445333,"r":18.541216568555683},{"dx":-139.0951151381605,"dy":-407.6930315816753,"r":18.989301333669573},{"dx":271.3753541014753,"dy":-132.80005203642332,"r":22.82581818662584},{"dx":-47.60868216893806,"dy":-236.59707334276337,"r":23.11259800987318},{"dx":275.2581442554428,"dy":-334.01111455832466,"r":23.438431933987886},{"dx":478.1157476708555,"dy":-125.79184382261658,"r":13.473195440135896},{"dx":-465.98872231458006,"dy":-291.2970302165266,"r":25.827038103248924},{"dx":113.41628237011416,"dy":-296.5820266503025,"r":22.511471113655716},{"dx":-257.6120019481504,"dy":-118.7800780040744,"r":23.37570374738425},{"dx":-225.40068766114618,"dy":-278.8577127185193,"r":16.297164094634354},{"dx":-351.1732264211234,"dy":-456.50038613791463,"r":18.065351735800505}].forEach((d, i) => {
+        tl.fromTo("#le-d" + i, { opacity: 1, x: 0, y: 0, scale: 0.4 }, { x: d.dx, y: d.dy, scale: 1, duration: 0.45, ease: "power2.out" }, 0.814 + i * 0.005);
+        tl.to("#le-d" + i, { y: d.dy + 600, duration: 0.6, ease: "power2.in" }, 0.814 + 0.45);
+        tl.set("#le-d" + i, { opacity: 0 }, 0.814 + 1.05);
+      });
+      [[0,-14],[0,8],[0,-4],[0,0]].forEach(([x,y],i)=>tl.to("#le-world",{y,duration:0.04,ease:"none"},0.814+i*0.04));
+      tl.fromTo("#le-t2", { opacity: 0, scale: 1.5, rotation: -6 }, { opacity: 1, scale: 1, rotation: -4, duration: 0.2, ease: "power4.out" }, 1.715);
+      tl.set(["#le-t2", "#le-splat"], { opacity: 0 }, 0);
+      window.__timelines["lemon"] = tl;
+    })();
+  </script>
+</template>

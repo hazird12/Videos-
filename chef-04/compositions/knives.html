@@ -1,0 +1,67 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: "Montserrat", sans-serif; }
+
+    .t { position: absolute; left: 0; right: 0; text-align: center; font-family: "Archivo Black", "Montserrat", sans-serif;
+         color: #fff; -webkit-text-stroke: 10px #2a1a12; paint-order: stroke fill; letter-spacing: -0.01em; line-height: 0.98;
+         text-shadow: 0 10px 0 rgba(42,26,18,0.35); }
+    .t span { display: inline-block; }
+    .y { color: #ffd23f; } .r { color: #e63b2e; }
+    #kn-cam { position: absolute; inset: 0; }
+    #kn-t1 { top: 215px; font-size: 76px; }
+    #kn-t2 { top: 400px; font-size: 64px; }
+  </style>
+  <div id="root" data-composition-id="knives" data-width="1080" data-height="1920">
+    <div id="kn-cam">
+      <svg viewBox="0 0 1080 1920" width="1080" height="1920" style="position:absolute;inset:0;overflow:visible">
+        <rect width="1080" height="1920" fill="#fff4e0"/>
+        <line x1="540" y1="560" x2="540" y2="1300" stroke="#2a1a12" stroke-width="6" stroke-dasharray="20 18"/>
+        <rect x="40" y="1160" width="480" height="70" rx="26" fill="#c08a55" stroke="#2a1a12" stroke-width="9"/>
+        <rect x="560" y="1160" width="480" height="70" rx="26" fill="#c08a55" stroke="#2a1a12" stroke-width="9"/>
+        <!-- izquierda: corte limpio -->
+        <g id="kn-l">
+          <path d="M120 1160 Q120 980 280 980 L280 1160 Z" fill="#f6e7c8" stroke="#2a1a12" stroke-width="9"/>
+          <path d="M300 1160 L300 980 Q460 980 460 1160 Z" fill="#f6e7c8" stroke="#2a1a12" stroke-width="9"/>
+          <path d="M150 1160 Q150 1010 280 1010 M180 1160 Q180 1040 280 1040 M330 1160 Q330 1010 300 1010" stroke="#d9a35a" stroke-width="5" fill="none"/>
+        </g>
+        <g id="kn-sharp"><g transform="translate(330 690) rotate(90)" stroke="#2a1a12" stroke-width="9" stroke-linejoin="round">
+  <path d="M0 0 L420 0 Q460 0 470 40 L0 60 Z" fill="#e8eef2"/>
+  <path d="M40 14 L400 14" stroke="#fff" stroke-width="8" fill="none"/>
+  <rect x="-210" y="0" width="210" height="64" rx="24" fill="#2e2e33"/><circle cx="-150" cy="32" r="8" fill="#b9c0c6"/><circle cx="-70" cy="32" r="8" fill="#b9c0c6"/>
+</g></g>
+        <g id="kn-gl" opacity="0"><g transform="translate(290 880) scale(0.55)"><path d="M-80 30 Q-110 -10 -70 -30 Q-60 -80 -10 -70 Q20 -110 60 -70 Q110 -70 100 -20 Q130 20 80 40 Z" fill="#9ad46b" stroke="#2a1a12" stroke-width="7" stroke-linejoin="round"/><path d="M-40 -20 q10 -12 22 0" stroke="#6fb446" stroke-width="7" fill="none" stroke-linecap="round"/></g></g>
+        <g id="kn-ok"><g transform="translate(290 1350)"><circle r="62" fill="#2fa36b" stroke="#2a1a12" stroke-width="9"/><path d="M-28 2 L-6 24 L30 -22" stroke="#fff" stroke-width="16" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+        <!-- derecha: aplastada -->
+        <g id="kn-r"><path d="M600 1160 Q620 1050 690 1040 Q760 1080 790 1030 Q870 1050 880 1100 Q960 1080 990 1160 Z" fill="#f6e7c8" stroke="#2a1a12" stroke-width="9"/>
+          <circle cx="650" cy="1110" r="10" fill="#e8f3c8" stroke="#2a1a12" stroke-width="3"/><circle cx="930" cy="1120" r="12" fill="#e8f3c8" stroke="#2a1a12" stroke-width="3"/></g>
+        <g id="kn-dull"><g transform="translate(800 690) rotate(90)" stroke="#2a1a12" stroke-width="9" stroke-linejoin="round">
+  <path d="M0 0 L420 0 Q460 0 470 40 L0 60 Z" fill="#a3a7aa"/>
+  <path d="M60 58 l20 -8 l20 8 l20 -8 l20 8 l20 -8 l20 8 l20 -8 l20 8 l20 -8 l20 8" fill="none" stroke-width="6"/>
+  <rect x="-210" y="0" width="210" height="64" rx="24" fill="#2e2e33"/><circle cx="-150" cy="32" r="8" fill="#b9c0c6"/><circle cx="-70" cy="32" r="8" fill="#b9c0c6"/>
+</g></g>
+        <g id="kn-g1" opacity="0"><g transform="translate(700 860) scale(1)"><path d="M-80 30 Q-110 -10 -70 -30 Q-60 -80 -10 -70 Q20 -110 60 -70 Q110 -70 100 -20 Q130 20 80 40 Z" fill="#9ad46b" stroke="#2a1a12" stroke-width="7" stroke-linejoin="round"/><path d="M-40 -20 q10 -12 22 0" stroke="#6fb446" stroke-width="7" fill="none" stroke-linecap="round"/></g></g><g id="kn-g2" opacity="0"><g transform="translate(900 780) scale(1.1)"><path d="M-80 30 Q-110 -10 -70 -30 Q-60 -80 -10 -70 Q20 -110 60 -70 Q110 -70 100 -20 Q130 20 80 40 Z" fill="#9ad46b" stroke="#2a1a12" stroke-width="7" stroke-linejoin="round"/><path d="M-40 -20 q10 -12 22 0" stroke="#6fb446" stroke-width="7" fill="none" stroke-linecap="round"/></g></g><g id="kn-g3" opacity="0"><g transform="translate(800 640) scale(0.9)"><path d="M-80 30 Q-110 -10 -70 -30 Q-60 -80 -10 -70 Q20 -110 60 -70 Q110 -70 100 -20 Q130 20 80 40 Z" fill="#9ad46b" stroke="#2a1a12" stroke-width="7" stroke-linejoin="round"/><path d="M-40 -20 q10 -12 22 0" stroke="#6fb446" stroke-width="7" fill="none" stroke-linecap="round"/></g></g>
+        <g id="kn-no"><g transform="translate(800 1350)"><circle r="62" fill="#e63b2e" stroke="#2a1a12" stroke-width="9"/><path d="M-24 -24 L24 24 M24 -24 L-24 24" stroke="#fff" stroke-width="16" stroke-linecap="round"/></g></g>
+      </svg>
+    </div>
+    <div id="kn-t1" class="t">CUCHILLO BIEN <span class="y">AFILADO</span></div>
+    <div id="kn-t2" class="t">MENOS <span class="y">GAS</span></div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#kn-cam", { x: -1080 }, { x: 0, duration: 0.4, ease: "expo.out" }, 0);
+      tl.fromTo("#kn-t1", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.18 }, 1.455);
+      tl.fromTo("#kn-sharp", { y: -260 }, { y: 0, duration: 0.25, ease: "power3.in" }, 3.043);
+      tl.fromTo("#kn-l", { x: 0 }, { x: 0, duration: 0.01 }, 0);
+      tl.fromTo("#kn-dull", { y: -260 }, { y: 120, duration: 0.45, ease: "power1.in" }, 3.343);
+      tl.fromTo("#kn-r", { scaleY: 1.6, svgOrigin: "800 1160" }, { scaleY: 1, duration: 0.35, ease: "power2.in" }, 3.443);
+      tl.fromTo("#kn-gl", { opacity: 0, y: 40 }, { opacity: 1, y: -60, duration: 0.9, ease: "power1.out" }, 3.343);
+      ["#kn-g1", "#kn-g2", "#kn-g3"].forEach((g, i) => tl.fromTo(g, { opacity: 0, y: 40, scale: 0.6, svgOrigin: "800 900" }, { opacity: 1, y: -60, scale: 1, duration: 0.9, ease: "power1.out" }, 3.643 + i * 0.12));
+      tl.fromTo("#kn-ok", { scale: 0, svgOrigin: "290 1350" }, { scale: 1, duration: 0.3, ease: "back.out(3)" }, 6.175);
+      tl.fromTo("#kn-no", { scale: 0, svgOrigin: "800 1350" }, { scale: 1, duration: 0.3, ease: "back.out(3)" }, 6.375);
+      tl.fromTo("#kn-t2", { opacity: 0, scale: 1.4 }, { opacity: 1, scale: 1, duration: 0.2, ease: "power4.out" }, 6.225);
+      tl.set("#kn-t2", { opacity: 0 }, 0);
+      window.__timelines["knives"] = tl;
+    })();
+  </script>
+</template>

@@ -1,0 +1,59 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: "Montserrat", sans-serif; }
+
+    .t { position: absolute; left: 0; right: 0; text-align: center; font-family: "Archivo Black", "Montserrat", sans-serif;
+         color: #fff; -webkit-text-stroke: 10px #2a1a12; paint-order: stroke fill; letter-spacing: -0.01em; line-height: 0.98;
+         text-shadow: 0 10px 0 rgba(42,26,18,0.35); }
+    .t span { display: inline-block; }
+    .y { color: #ffd23f; } .r { color: #e63b2e; }
+    #fz-cam { position: absolute; inset: 0; }
+    .chk { position: absolute; left: 110px; font: 900 64px/1 "Archivo Black", sans-serif; color: #fff; -webkit-text-stroke: 9px #2a1a12; paint-order: stroke fill; display: flex; align-items: center; gap: 26px; }
+    .chk i { display: inline-block; width: 86px; height: 86px; border-radius: 18px; background: #ffd23f; border: 8px solid #2a1a12; position: relative; }
+    .chk i::after { content: ""; position: absolute; left: 22px; top: 6px; width: 24px; height: 46px; border: solid #2a1a12; border-width: 0 12px 12px 0; transform: rotate(45deg); }
+    #fz-c1 { top: 215px; } #fz-c2 { top: 335px; }
+  </style>
+  <div id="root" data-composition-id="fridge" data-width="1080" data-height="1920">
+    <div id="fz-cam">
+      <svg viewBox="0 0 1080 1920" width="1080" height="1920" style="position:absolute;inset:0;overflow:visible">
+        <rect width="1080" height="1920" fill="#e3f2fb"/>
+        <rect x="260" y="520" width="560" height="760" rx="40" fill="#f4f7f9" stroke="#2a1a12" stroke-width="12"/>
+        <rect x="290" y="550" width="500" height="700" rx="26" fill="#cfe9f7" stroke="#2a1a12" stroke-width="7"/>
+        <path d="M300 800 H780 M300 1030 H780" stroke="#2a1a12" stroke-width="7"/>
+        <g id="fz-oni"><g transform="translate(540 905) scale(0.45)" stroke="#2a1a12" stroke-width="20.0" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M0 -200 Q-30 -150 -60 -130 Q-200 -80 -200 40 Q-200 190 0 200 Q200 190 200 40 Q200 -80 60 -130 Q30 -150 0 -200 Z" fill="#d9a35a"/>
+  <path d="M0 -190 Q-120 -60 -100 180 M0 -190 Q120 -60 100 180 M0 -190 L0 200" fill="none" stroke="#c78a3e" stroke-width="15.6"/>
+  <path d="M-10 -200 Q-20 -250 -40 -270 M10 -200 Q20 -250 30 -280" fill="none" stroke="#7a5a2a" stroke-width="22.2"/>
+  <path d="M-30 196 L-40 230 M0 200 L0 240 M30 196 L42 228" fill="none" stroke="#7a5a2a" stroke-width="15.6"/>
+  
+</g></g>
+        <g id="fz-snow" fill="#fff" stroke="#2a1a12" stroke-width="4">
+          <g transform="translate(360 640)"><path d="M0 -26 V26 M-22 -13 L22 13 M-22 13 L22 -13" stroke="#5bb8f0" stroke-width="7" stroke-linecap="round"/></g><g transform="translate(700 660)"><path d="M0 -26 V26 M-22 -13 L22 13 M-22 13 L22 -13" stroke="#5bb8f0" stroke-width="7" stroke-linecap="round"/></g><g transform="translate(400 960)"><path d="M0 -26 V26 M-22 -13 L22 13 M-22 13 L22 -13" stroke="#5bb8f0" stroke-width="7" stroke-linecap="round"/></g><g transform="translate(690 950)"><path d="M0 -26 V26 M-22 -13 L22 13 M-22 13 L22 -13" stroke="#5bb8f0" stroke-width="7" stroke-linecap="round"/></g><g transform="translate(540 1150)"><path d="M0 -26 V26 M-22 -13 L22 13 M-22 13 L22 -13" stroke="#5bb8f0" stroke-width="7" stroke-linecap="round"/></g><g transform="translate(360 1170)"><path d="M0 -26 V26 M-22 -13 L22 13 M-22 13 L22 -13" stroke="#5bb8f0" stroke-width="7" stroke-linecap="round"/></g>
+        </g>
+        <g id="fz-door"><rect x="260" y="520" width="560" height="760" rx="40" fill="#f4f7f9" stroke="#2a1a12" stroke-width="12"/>
+          <rect x="740" y="760" width="26" height="240" rx="12" fill="#b9c0c6" stroke="#2a1a12" stroke-width="6"/></g>
+        <!-- termómetro -->
+        <g id="fz-th" transform="translate(910 900)" stroke="#2a1a12" stroke-width="8">
+          <rect x="-22" y="-200" width="44" height="240" rx="22" fill="#fff"/><circle cy="70" r="44" fill="#5bb8f0"/>
+          <rect id="fz-merc" x="-10" y="-60" width="20" height="120" fill="#5bb8f0" stroke="none"/>
+        </g>
+      </svg>
+    </div>
+    <div id="fz-c1" class="chk"><i></i><span>CUCHILLO AFILADO</span></div>
+    <div id="fz-c2" class="chk"><i></i><span style="color:#ffd23f">CEBOLLA FRÍA</span></div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#fz-cam", { y: 1920 }, { y: 0, duration: 0.4, ease: "expo.out" }, 0);
+      tl.fromTo("#fz-c1", { opacity: 0, x: -60 }, { opacity: 1, x: 0, duration: 0.3, ease: "expo.out" }, 0.3);
+      tl.fromTo("#fz-door", { scaleX: 1, svgOrigin: "260 900" }, { scaleX: 0.08, duration: 0.4, ease: "power2.inOut" }, 0.4);
+      tl.fromTo("#fz-oni", { y: -700, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, ease: "back.out(1.6)" }, 0.68);
+      tl.fromTo("#fz-snow", { opacity: 0, scale: 0.6, svgOrigin: "540 900" }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(2)" }, 0.98);
+      tl.fromTo("#fz-merc", { attr: { y: -150, height: 210 } }, { attr: { y: 10, height: 50 }, duration: 0.9, ease: "power2.inOut" }, 0.98);
+      tl.fromTo("#fz-c2", { opacity: 0, x: -60 }, { opacity: 1, x: 0, duration: 0.3, ease: "expo.out" }, 1.928);
+      tl.set("#fz-oni", { opacity: 0 }, 0);
+      window.__timelines["fridge"] = tl;
+    })();
+  </script>
+</template>

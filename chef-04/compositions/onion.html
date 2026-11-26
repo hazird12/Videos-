@@ -1,0 +1,37 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: "Montserrat", sans-serif; }
+
+    #on-cam { position: absolute; inset: 0; transform-origin: 540px 1000px; }
+  </style>
+  <div id="root" data-composition-id="onion" data-width="1080" data-height="1920">
+    <div id="on-cam">
+      <svg viewBox="0 0 1080 1920" width="1080" height="1920" style="position:absolute;inset:0;overflow:visible">
+        <rect width="1080" height="1920" fill="#e7f3d9"/>
+        <rect x="60" y="1180" width="960" height="120" rx="40" fill="#c08a55" stroke="#2a1a12" stroke-width="10"/>
+        <path d="M120 1220 q300 -20 840 10" stroke="#a8743f" stroke-width="6" fill="none"/>
+        <g id="on-oni"><g transform="translate(540 960) scale(1.05)" stroke="#2a1a12" stroke-width="8.6" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M0 -200 Q-30 -150 -60 -130 Q-200 -80 -200 40 Q-200 190 0 200 Q200 190 200 40 Q200 -80 60 -130 Q30 -150 0 -200 Z" fill="#d9a35a"/>
+  <path d="M0 -190 Q-120 -60 -100 180 M0 -190 Q120 -60 100 180 M0 -190 L0 200" fill="none" stroke="#c78a3e" stroke-width="6.7"/>
+  <path d="M-10 -200 Q-20 -250 -40 -270 M10 -200 Q20 -250 30 -280" fill="none" stroke="#7a5a2a" stroke-width="9.5"/>
+  <path d="M-30 196 L-40 230 M0 200 L0 240 M30 196 L42 228" fill="none" stroke="#7a5a2a" stroke-width="6.7"/>
+  <g stroke="#2a1a12"><ellipse cx="-62" cy="10" rx="26" ry="32" fill="#fff" stroke-width="7"/><ellipse cx="62" cy="10" rx="26" ry="32" fill="#fff" stroke-width="7"/>
+  <circle cx="-56" cy="18" r="13" fill="#2a1a12" stroke="none"/><circle cx="56" cy="18" r="13" fill="#2a1a12" stroke="none"/>
+  <path d="M-100 -40 L-30 -14 M100 -40 L30 -14" stroke-width="14"/><path d="M-40 90 Q0 60 40 90" fill="none" stroke-width="10"/></g>
+</g></g>
+        <g id="on-g1" opacity="0"><g transform="translate(300 720) scale(1.1)"><path d="M-80 30 Q-110 -10 -70 -30 Q-60 -80 -10 -70 Q20 -110 60 -70 Q110 -70 100 -20 Q130 20 80 40 Z" fill="#9ad46b" stroke="#2a1a12" stroke-width="7" stroke-linejoin="round"/><path d="M-40 -20 q10 -12 22 0" stroke="#6fb446" stroke-width="7" fill="none" stroke-linecap="round"/></g></g><g id="on-g2" opacity="0"><g transform="translate(790 650) scale(1.3)"><path d="M-80 30 Q-110 -10 -70 -30 Q-60 -80 -10 -70 Q20 -110 60 -70 Q110 -70 100 -20 Q130 20 80 40 Z" fill="#9ad46b" stroke="#2a1a12" stroke-width="7" stroke-linejoin="round"/><path d="M-40 -20 q10 -12 22 0" stroke="#6fb446" stroke-width="7" fill="none" stroke-linecap="round"/></g></g><g id="on-g3" opacity="0"><g transform="translate(520 560) scale(0.9)"><path d="M-80 30 Q-110 -10 -70 -30 Q-60 -80 -10 -70 Q20 -110 60 -70 Q110 -70 100 -20 Q130 20 80 40 Z" fill="#9ad46b" stroke="#2a1a12" stroke-width="7" stroke-linejoin="round"/><path d="M-40 -20 q10 -12 22 0" stroke="#6fb446" stroke-width="7" fill="none" stroke-linecap="round"/></g></g><g id="on-g4" opacity="0"><g transform="translate(220 520) scale(0.8)"><path d="M-80 30 Q-110 -10 -70 -30 Q-60 -80 -10 -70 Q20 -110 60 -70 Q110 -70 100 -20 Q130 20 80 40 Z" fill="#9ad46b" stroke="#2a1a12" stroke-width="7" stroke-linejoin="round"/><path d="M-40 -20 q10 -12 22 0" stroke="#6fb446" stroke-width="7" fill="none" stroke-linecap="round"/></g></g><g id="on-g5" opacity="0"><g transform="translate(860 460) scale(0.8)"><path d="M-80 30 Q-110 -10 -70 -30 Q-60 -80 -10 -70 Q20 -110 60 -70 Q110 -70 100 -20 Q130 20 80 40 Z" fill="#9ad46b" stroke="#2a1a12" stroke-width="7" stroke-linejoin="round"/><path d="M-40 -20 q10 -12 22 0" stroke="#6fb446" stroke-width="7" fill="none" stroke-linecap="round"/></g></g>
+      </svg>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#on-oni", { scaleY: 0.92, scaleX: 1.06, svgOrigin: "540 1170" }, { scaleY: 1, scaleX: 1, duration: 0.25, ease: "back.out(3)", repeat: 4, yoyo: true, repeatDelay: 0.25 }, 0);
+      [0.0, 0.2, 0.45, 0.7, 0.95].forEach((t, i) => {
+        tl.fromTo("#on-g" + (i + 1), { opacity: i < 2 ? 1 : 0, y: 0, scale: 0.6, svgOrigin: "540 900" }, { opacity: 1, y: -160, scale: 1, duration: 1.2, ease: "power1.out" }, t);
+      });
+      tl.fromTo("#on-cam", { scale: 1 }, { scale: 1.08, duration: 2.697, ease: "power2.out" }, 0);
+      window.__timelines["onion"] = tl;
+    })();
+  </script>
+</template>

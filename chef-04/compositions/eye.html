@@ -1,0 +1,52 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: "Montserrat", sans-serif; }
+
+    .t { position: absolute; left: 0; right: 0; text-align: center; font-family: "Archivo Black", "Montserrat", sans-serif;
+         color: #fff; -webkit-text-stroke: 10px #2a1a12; paint-order: stroke fill; letter-spacing: -0.01em; line-height: 0.98;
+         text-shadow: 0 10px 0 rgba(42,26,18,0.35); }
+    .t span { display: inline-block; }
+    .y { color: #ffd23f; } .r { color: #e63b2e; }
+    #ey-cam { position: absolute; inset: 0; transform-origin: 540px 800px; }
+    #ey-t1 { top: 215px; font-size: 84px; }
+    #ey-t2 { top: 215px; font-size: 104px; }
+  </style>
+  <div id="root" data-composition-id="eye" data-width="1080" data-height="1920">
+    <div id="ey-cam">
+      <svg viewBox="0 0 1080 1920" width="1080" height="1920" style="position:absolute;inset:0;overflow:visible">
+        <rect width="1080" height="1920" fill="#dff1fb"/>
+        <g id="ey-gas" opacity="1"><g transform="translate(540 560) scale(1.6)"><path d="M-80 30 Q-110 -10 -70 -30 Q-60 -80 -10 -70 Q20 -110 60 -70 Q110 -70 100 -20 Q130 20 80 40 Z" fill="#9ad46b" stroke="#2a1a12" stroke-width="7" stroke-linejoin="round"/><path d="M-40 -20 q10 -12 22 0" stroke="#6fb446" stroke-width="7" fill="none" stroke-linecap="round"/></g></g>
+        <g id="ey-ball"><g transform="translate(540 820)">
+          <path id="ey-white" d="M-330 0 Q0 -250 330 0 Q0 250 -330 0 Z" fill="#fff" stroke="#2a1a12" stroke-width="12"/>
+          <g id="ey-red" opacity="0" stroke="#e8402f" stroke-width="7" fill="none" stroke-linecap="round">
+            <path d="M-300 0 q40 -10 70 -40 q20 20 50 10"/><path d="M300 0 q-40 -12 -70 -36 q-20 18 -50 10"/><path d="M-250 70 q50 -10 80 -40"/><path d="M250 70 q-50 -10 -80 -40"/>
+          </g>
+          <circle r="110" fill="#7b5230" stroke="#2a1a12" stroke-width="9"/><circle r="52" fill="#2a1a12"/><circle cx="28" cy="-30" r="18" fill="#fff"/>
+        </g></g>
+        <g><g transform="translate(220 830)"><path id="ey-tr0" d="M0 -40 Q30 0 0 30 Q-30 0 0 -40 Z" fill="#5bb8f0" stroke="#2a1a12" stroke-width="6" opacity="0"/></g><g transform="translate(860 830)"><path id="ey-tr1" d="M0 -40 Q30 0 0 30 Q-30 0 0 -40 Z" fill="#5bb8f0" stroke="#2a1a12" stroke-width="6" opacity="0"/></g><g transform="translate(220 830)"><path id="ey-tr2" d="M0 -40 Q30 0 0 30 Q-30 0 0 -40 Z" fill="#5bb8f0" stroke="#2a1a12" stroke-width="6" opacity="0"/></g><g transform="translate(860 830)"><path id="ey-tr3" d="M0 -40 Q30 0 0 30 Q-30 0 0 -40 Z" fill="#5bb8f0" stroke="#2a1a12" stroke-width="6" opacity="0"/></g><g transform="translate(220 830)"><path id="ey-tr4" d="M0 -40 Q30 0 0 30 Q-30 0 0 -40 Z" fill="#5bb8f0" stroke="#2a1a12" stroke-width="6" opacity="0"/></g><g transform="translate(860 830)"><path id="ey-tr5" d="M0 -40 Q30 0 0 30 Q-30 0 0 -40 Z" fill="#5bb8f0" stroke="#2a1a12" stroke-width="6" opacity="0"/></g><g transform="translate(220 830)"><path id="ey-tr6" d="M0 -40 Q30 0 0 30 Q-30 0 0 -40 Z" fill="#5bb8f0" stroke="#2a1a12" stroke-width="6" opacity="0"/></g><g transform="translate(860 830)"><path id="ey-tr7" d="M0 -40 Q30 0 0 30 Q-30 0 0 -40 Z" fill="#5bb8f0" stroke="#2a1a12" stroke-width="6" opacity="0"/></g></g>
+      </svg>
+    </div>
+    <div id="ey-t1" class="t">LOS OJOS<br>SE <span class="y">IRRITAN</span></div>
+    <div id="ey-t2" class="t">¡A <span class="y">LAVAR</span>!</div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#ey-cam", { x: 1080 }, { x: 0, duration: 0.4, ease: "expo.out" }, 0);
+      tl.fromTo("#ey-ball", { scaleY: 1, svgOrigin: "540 820" }, { scaleY: 1, duration: 0.01 }, 0);
+      tl.fromTo("#ey-gas", { y: -400, opacity: 0 }, { y: 0, opacity: 1, duration: 0.6, ease: "power2.out" }, 0.2);
+      tl.fromTo("#ey-t1", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.18 }, 0.25);
+      tl.fromTo("#ey-red", { opacity: 0 }, { opacity: 1, duration: 0.3 }, 0.836);
+      tl.to("#ey-ball", { scaleY: 0.55, duration: 0.25, ease: "power2.inOut" }, 0.936);
+      tl.to("#ey-t1", { opacity: 0, duration: 0.12 }, 1.626);
+      tl.fromTo("#ey-t2", { opacity: 0, scale: 1.4 }, { opacity: 1, scale: 1, duration: 0.2, ease: "power4.out" }, 1.676);
+      [{"side":0,"t":2.5989999999999998},{"side":1,"t":2.7289999999999996},{"side":0,"t":2.859},{"side":1,"t":2.989},{"side":0,"t":3.1189999999999998},{"side":1,"t":3.2489999999999997},{"side":0,"t":3.3789999999999996},{"side":1,"t":3.509}].forEach((t, i) => {
+        tl.fromTo("#ey-tr" + i, { opacity: 1, y: 0, scale: 0.4 }, { y: 520, scale: 1, duration: 0.7, ease: "power2.in" }, t.t);
+        tl.set("#ey-tr" + i, { opacity: 0 }, t.t + 0.7);
+      });
+      tl.to("#ey-gas", { x: 700, opacity: 0, duration: 0.5, ease: "power2.in" }, 3.149);
+      tl.set("#ey-t2", { opacity: 0 }, 0);
+      window.__timelines["eye"] = tl;
+    })();
+  </script>
+</template>
